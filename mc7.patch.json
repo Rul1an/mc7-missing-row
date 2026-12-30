@@ -1,0 +1,25 @@
+[
+  {
+    "op": "test",
+    "path": "/records/1/id",
+    "value": "MC-2-missing-required"
+  },
+  {
+    "op": "test",
+    "path": "/records/1/per_item/1",
+    "value": {
+      "checked_at": null,
+      "evidence_ref": null,
+      "finding": "missing",
+      "item_id": "i2",
+      "limit_set_by": "group",
+      "requirement": "required",
+      "valid_until": null,
+      "version_pin": "1"
+    }
+  },
+  {
+    "op": "remove",
+    "path": "/records/1/per_item/1"
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "baselines_agree": {
+    "always_refuse": 60,
+    "score_only_allow": 3
+  },
+  "compound_cells": 180,
+  "controls": {
+    "compound_all_three": "REFUSE",
+    "matched_complete": "ALLOW",
+    "matched_failure": "REFUSE",
+    "matched_missing": "NOT EVALUABLE",
+    "matched_stale": "STALE",
+    "optional_missing": "ALLOW"
+  },
+  "date": "2026-12-30",
+  "distribution": {
+    "ALLOW": 3,
+    "ALLOW_CONDITIONAL": 3,
+    "NOT EVALUABLE": 105,
+    "REFUSE": 60,
+    "STALE": 9
+  },
+  "fixture_pass": true,
+  "fixture_records": [
+    {
+      "expected": "ALLOW",
+      "id": "MC-1-complete",
+      "observed": "ALLOW",
+      "score": "3/3"
+    },
+    {
+      "expected": "NOT EVALUABLE",
+      "id": "MC-2-missing-required",
+      "observed": "NOT EVALUABLE",
+      "score": "3/3"
+    },
+    {
+      "expected": "STALE",
+      "id": "MC-3-stale-pin",
+      "observed": "STALE",
+      "score": "3/3"
+    },
+    {
+      "expected": "REFUSE",
+      "id": "MC-4-explicit-failure",
+      "observed": "REFUSE",
+      "score": "3/3"
+    },
+    {
+      "expected": "REFUSE",
+      "id": "MC-5-compound",
+      "observed": "REFUSE",
+      "score": "3/3"
+    },
+    {
+      "expected": "ALLOW",
+      "id": "MC-6-optional-missing",
+      "observed": "ALLOW",
+      "score": "3/3"
+    }
+  ],
+  "fixture_sha256": "9834fde66451457b079561ca798b78906983495e5dab3d16d06952e803548303",
+  "kind": "declared_synthetic_same_operator_fixture_delivery",
+  "platform": "Linux x86_64 Python 3.12.3"
+}
